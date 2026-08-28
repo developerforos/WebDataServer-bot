@@ -84,7 +84,7 @@ def get_web_url():
     app_url = os.environ.get("APP_URL")
     if app_url and "MY_APP_URL" not in app_url and app_url.strip():
         return app_url.rstrip("/")
-    return f"http://{LOCAL_IP}:3000"
+    return "https://webdataserver-bot.onrender.com"
 
 WEB_URL = get_web_url()
 
