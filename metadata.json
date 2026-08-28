@@ -1,0 +1,6 @@
+{
+  "name": "Stories Server",
+  "description": "An interactive Telegram Bot and Web Server simulator for managing secure story storage, upgrading SSD tiers, and monitoring system status.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
