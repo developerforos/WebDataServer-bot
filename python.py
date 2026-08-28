@@ -26,7 +26,7 @@ Requirements:
     pip install Flask pyTelegramBotAPI
 
 Usage:
-    export TELEGRAM_BOT_TOKEN="your_bot_token_here"
+    export TELEGRAM_BOT_TOKEN="8916174837:AAHpB-2jdLkjknXmWQXAvtkeZZ4SYAK8j8c"
     python python.py
 """
 
