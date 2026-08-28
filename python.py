@@ -632,7 +632,7 @@ def bot_register():
 # Telegram Bot Core Integration
 # -----------------------------------------------------------------------------
 def run_telegram_bot():
-    token = os.environ.get("TELEGRAM_BOT_TOKEN") or "8916174837:AAGRPsv0hL3qw-jzWRZJ-KLfGc5obc1780w"
+    token = os.environ.get("TELEGRAM_BOT_TOKEN") or "8916174837:AAHpB-2jdLkjknXmWQXAvtkeZZ4SYAK8j8c"
     if not token:
         print("[!] Warning: TELEGRAM_BOT_TOKEN environment variable is not set. Bot thread idle.")
         return
